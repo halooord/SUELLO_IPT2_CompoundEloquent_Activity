@@ -46,26 +46,27 @@
                 <option value="daily">Daily</option>
             </select>
 
-            <table class="w-100">
+            <div class="mt-3">
+            <table class="w-full border-collapse text-left">
                 <thead>
                     <tr>
-                        <th class="px-2 py-1">Loan ID</th>
-                        <th class="px-2 py-1">Debtor</th>
-                        <th class="px-2 py-1">Type</th>
-                        <th class="px-2 py-1">Terms</th>
-                        <th class="px-2 py-1">Principal</th>
-                        <th class="px-2 py-1">Balance</th>
+                        <th class="px-3 py-2">Loan ID</th>
+                        <th class="px-3 py-2">Debtor</th>
+                        <th class="px-3 py-2">Type</th>
+                        <th class="px-3 py-2">Terms</th>
+                        <th class="px-3 py-2">Principal</th>
+                        <th class="px-3 py-2">Balance</th>
                     </tr>
                 </thead>
                 <tbody>
                   @forelse ($loans as $loan)
                     <tr data-loan-type="{{ strtolower($loan->type) }}">
-                        <td class="px-2 py-1">{{ $loan->id }}</td>
-                        <td class="px-2 py-1">{{ $loan->debtor->fname }} {{ $loan->debtor->lname }}</td>
-                        <td class="px-2 py-1">{{ $loan->type }}</td>
-                        <td class="px-2 py-1">{{ $loan->terms }}</td>
-                        <td class="px-2 py-1">{{ $loan->principal }}</td>
-                        <td class="px-2 py-1">{{ $loan->balance }}</td>
+                        <td class="px-3 py-2">{{ $loan->id }}</td>
+                        <td class="px-3 py-2">{{ $loan->debtor->fname }} {{ $loan->debtor->lname }}</td>
+                        <td class="px-3 py-2">{{ $loan->type }}</td>
+                        <td class="px-3 py-2">{{ $loan->terms }}</td>
+                        <td class="px-3 py-2">{{ $loan->principal }}</td>
+                        <td class="px-3 py-2">{{ $loan->balance }}</td>
                     </tr>
                   @empty
                     <tr>
@@ -74,6 +75,7 @@
                   @endforelse
                 </tbody>
             </table>
+            </div>
         </div>
 
     <script>

@@ -15,8 +15,9 @@
                         <th scope="col" class="px-5 py-3 font-semibold">Loan ID</th>
                         <th scope="col" class="px-5 py-3 font-semibold">Debtor Name</th>
                         <th scope="col" class="px-5 py-3 font-semibold">Type</th>
-                        <th scope="col" class="px-5 py-3 font-semibold">Terms</th>
-                        <th scope="col" class="px-5 py-3 font-semibold">Principal</th>
+                        <th scope="col" class="px-5 py-3 text-right font-semibold">Terms</th>
+                        <th scope="col" class="px-5 py-3 text-right font-semibold">Principal</th>
+                        <th scope="col" class="px-5 py-3 text-right font-semibold">Actions</th>
                     </tr>
                 </thead>
                 <tbody class="divide-y divide-stone-200 dark:divide-stone-800">
@@ -37,7 +38,7 @@
                         </tr>
                     @empty
                         <tr>
-                            <td colspan="5" class="px-5 py-10 text-center text-stone-600 dark:text-stone-400">No loans to display.</td>
+                            <td colspan="6" class="px-5 py-10 text-center text-stone-600 dark:text-stone-400">No loans to display.</td>
                         </tr>
                     @endforelse
                 </tbody>
